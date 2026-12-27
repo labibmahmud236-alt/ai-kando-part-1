@@ -5,10 +5,10 @@ The voice track is the original audio, unchanged.
 
 The video is too large for a normal Git file, so it is attached to the release.
 
-## Download / দেখার লিংক
+## Download / ডাউনলোড লিংক
 
 - Release page: https://github.com/labibmahmud236-alt/ai-kando-part-1/releases/tag/v1.0.0
 - Video (MP4, 1.97 GB): https://github.com/labibmahmud236-alt/ai-kando-part-1/releases/download/v1.0.0/AI-kando-Part-1_1080p30_UPLOAD.mp4
 - Thumbnail (JPG): https://github.com/labibmahmud236-alt/ai-kando-part-1/releases/download/v1.0.0/thumbnail_AI-kando-P1.jpg
 
-Play it in the browser from the release page, or download the MP4 to keep it.
+Click the MP4 link to download the video, then open it on your phone or computer.
